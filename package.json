@@ -9,11 +9,9 @@
     "url": "git+https://github.com/thescientist13/mocha-esm-config.git"
   },
   "scripts": {
-    "test": "mocha",
-    "postinstall": "patch-package"
+    "test": "mocha"
   },
   "devDependencies": {
-    "mocha": "^11.7.1",
-    "patch-package": "^8.0.0"
+    "mocha": "^12.0.0-beta-4"
   }
 }
